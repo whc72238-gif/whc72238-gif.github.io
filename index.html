@@ -23,6 +23,96 @@
 <meta name="apple-itunes-app" content="app-id=6791676098">
 <meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1a1816" media="(prefers-color-scheme: dark)">
+<!-- 🆕 S6 구조화 데이터 (PM 발주 24 · 2026-11-21) — 앱 소개(MobileApplication · 평점 없음) + 자주 묻는 것들(FAQPage).
+     🚨 문답 글은 아래 「자주 묻는 것들」 화면 글과 한 글자도 다르지 않아야 한다 — 문답을 고치면 앱 리포
+     `node tools/check-site-jsonld.cjs --print` 로 다시 뽑아 이 블록을 바꾸고, `node tools/check-site-jsonld.cjs` 로 대조한다. -->
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "낙서장씨",
+    "alternateName": "Commaday",
+    "url": "https://nakseojangssi.com/",
+    "description": "하루 한 줄이면 충분해요. 회원가입 없이 열자마자 쓰고, 기록은 내 폰에만 남아요. 막막한 날엔 오늘의 주제가 거들고, 쉬는 날엔 쉼표가 기록을 대신 이어줘요.",
+    "image": "https://nakseojangssi.com/og.png",
+    "operatingSystem": "iOS, Android",
+    "applicationCategory": "LifestyleApplication",
+    "inLanguage": "ko",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "KRW"
+    },
+    "sameAs": [
+      "https://apps.apple.com/kr/app/id6791676098",
+      "https://play.google.com/store/apps/details?id=com.nakseojangssi.app"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "회원가입이 필요한가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "<p>아니요. 열자마자 바로 쓸 수 있어요.</p>"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "쉼표는 어떻게 생기나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "<p>매일 쓰면 7일마다 하나씩 생기고, 두 개까지 모아둘 수 있어요. 하루쯤 건너뛴 날은 쉼표가 기록을 대신 이어줘요.</p>"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "휴대폰을 바꾸면 기록은요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "<p>구글 드라이브 백업으로 글과 사진을 새 휴대폰에 옮길 수 있어요. <b>순서가 중요해요.</b></p><ol><li><b>쓰던 휴대폰에서 먼저</b> 설정 › 백업 및 복원 › <b>구글 드라이브에 백업</b>을 눌러 주세요. <b>마지막 백업</b> 날짜가 오늘로 바뀌었는지 확인해 주세요.</li><li><b>새 휴대폰</b>에 낙서장씨를 설치하고, <b>글을 쓰기 전에</b> 설정 › 백업 및 복원 › <b>드라이브에서 복원</b>을 눌러 주세요. 로그인할 때 쓰던 휴대폰과 같은 구글 계정을 골라 주세요.</li><li>복원이 끝나면 새 휴대폰에서 이어 쓰면 돼요.</li></ol><p>복원 전에 새 휴대폰에서 글을 쓰고 백업하면 드라이브에 있던 기록이 지워질 수 있어요. 쓰던 휴대폰을 초기화하거나 앱을 지우는 건 새 휴대폰에서 글과 사진이 다 보이는지 확인한 뒤에 해 주세요.</p><p>iPhone과 Android 사이에서도 같은 순서로 옮길 수 있어요.</p>"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "휴대폰을 바꾸면 프리미엄은요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "<p>같은 스토어 안에서는 돌아와요. iPhone에서는 설정 › 프리미엄 화면 아래 <b>구매 복원</b>을 눌러 주세요. Android에서는 같은 구글 계정이면 그대로 돌아와요.</p><p>구매는 App Store와 Google Play에 따로 남아서, iPhone과 Android를 오가면 프리미엄은 넘어가지 않아요. 옮긴 글과 사진은 그대로 보이고, 프리미엄 기능을 이어 쓰려면 새 휴대폰에서 다시 구매해야 해요.</p>"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "광고는 언제 나오나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "<p>직접 고를 때만 나와요. 며칠에 한 번, 글을 저장하고 나면 광고를 보고 쉼표를 받을지 물어요. 넘기면 광고는 나오지 않아요.</p>"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "지난 기록을 찾을 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "<p>네. 달력 아래 <b>기록 찾기</b>를 누르면 단어나 날짜로 지난 기록을 찾을 수 있어요. 9월 14일처럼 날짜로 쳐도 찾아요.</p>"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "기록을 지우려면요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "<p>앱을 삭제하면 휴대폰에 저장된 기록이 함께 지워져요. 드라이브 백업은 구글 드라이브 설정의 앱 관리에서 지울 수 있어요.</p>"
+        }
+      }
+    ]
+  }
+]
+</script>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -176,8 +266,8 @@
         <p class="facts"><span>무료</span><span>회원가입 없이</span><span>기록은 내 폰에만</span></p>
         <div class="stores">
           <!-- 📌 App Store 직링크 (2026-08-02 원복) — 인스타 인앱 브라우저에서는 경유해도 똑같이 막힌다(실측). /ios/ 는 단축 링크로 존치.
-               App Store 캠페인 링크(pt=제공자 토큰&ct=site-hero, §6)는 토큰이 대표 손이라 받을 때까지 평소 링크 -->
-          <a class="apple" href="https://apps.apple.com/kr/app/id6791676098"><img src="badges/app-store-ko.svg" width="156" height="48" alt="App Store에서 다운로드하기"></a>
+               🆕 S4 (2026-11-21 · PM 발주 24) App Store 캠페인 링크 ct=site-hero — /m/ 과 같은 꼴 · 같은 제공자 토큰(pt) → ASC 앱 분석 「캠페인」에서 첫 화면 몫을 따로 센다 -->
+          <a class="apple" href="https://apps.apple.com/app/apple-store/id6791676098?pt=129181180&amp;ct=site-hero&amp;mt=8"><img src="badges/app-store-ko.svg" width="156" height="48" alt="App Store에서 다운로드하기"></a>
           <!-- 📌 Play 직링크 (2026-08-03 출시) + 캠페인 표지(§6): utm_source=nakseojangssi.com · medium=site · campaign=hero
                → Play Console 획득 보고서 「추적 채널(UTM)」 -->
           <a class="google" href="https://play.google.com/store/apps/details?id=com.nakseojangssi.app&referrer=utm_source%3Dnakseojangssi.com%26utm_medium%3Dsite%26utm_campaign%3Dhero"><img src="badges/google-play-ko.png" width="186" height="72" alt="Google Play에서 다운로드"></a>
