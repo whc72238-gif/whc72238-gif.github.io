@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <!-- 🆕 메타 광고 도착 페이지 /m/ (개발 발주 21 · 2026-11-15 · 대표 11/15 PM 세션 「한 주 미루기」 — R1 11/24 ~ 26).
      메타 트래픽 목표는 App Store 링크를 도착 주소로 못 쓴다(#1487810) → 광고는 이 페이지로 오고, 여기 App Store 단추가 ASC 캠페인 링크다.
-     쓰는 주소: R1 = /m/?ct=meta-r1 · R2 = /m/?ct=meta-r2 · 시딩 /m/?ct=seed-blog · ?ct=seed-ig · 글 ?ct=gn (발주 24 · 11/21)
+     쓰는 주소: R1 = /m/?ct=meta-r1 · R2 = /m/?ct=meta-r2 · 시딩 /m/?ct=seed-blog · ?ct=seed-ig · 글 ?ct=gn · 자체 블로그 ?ct=nblog (발주 24 · 11/21)
      (ct 가 아래 목록에 없으면 평소 App Store 링크 — 캠페인으로 안 센다. 첫 화면은 11/21 부터 ct=site-hero 라 여기와 그 한 줄이 다르다).
      🔑 내용은 첫 화면(index.html)과 같다 — 다른 곳은 여섯뿐: ① noindex ② canonical 뺌 ③ 스마트 배너(apple-itunes-app) 뺌
         (사파리에서 배너로 받으면 캠페인으로 안 셈 · 인앱 브라우저엔 원래 안 뜸) ④ 상대 경로 → 절대 경로(img · badges · privacy-policy.html)
@@ -357,7 +357,9 @@
       //    GeekNews 글(gn) = docs/seo-aeo/drafts.md(글을 안 내면 안 쓰이는 줄)
       'seed-blog': 'https://apps.apple.com/app/apple-store/id6791676098?pt=129181180&ct=seed-blog&mt=8',
       'seed-ig': 'https://apps.apple.com/app/apple-store/id6791676098?pt=129181180&ct=seed-ig&mt=8',
-      'gn': 'https://apps.apple.com/app/apple-store/id6791676098?pt=129181180&ct=gn&mt=8'
+      'gn': 'https://apps.apple.com/app/apple-store/id6791676098?pt=129181180&ct=gn&mt=8',
+      // 자체 네이버 블로그 글 끝 링크(nblog · PM 11/21 덧 — 블로그를 안 열면 안 쓰이는 줄)
+      'nblog': 'https://apps.apple.com/app/apple-store/id6791676098?pt=129181180&ct=nblog&mt=8'
     };
     var m = /[?&]ct=([^&#]*)/.exec(location.search);
     var ct = m ? decodeURIComponent(m[1]) : '';
