@@ -191,9 +191,8 @@ p{margin:0}
 .eyebrow{font-size:clamp(16px,1.6vw,19px);color:var(--muted)}
 h1{font-size:clamp(46px,7vw,88px);line-height:1.08;margin-top:14px}
 h1 span{display:block}
-.about{color:var(--muted);line-height:1.65;max-width:34em;margin:20px auto 0;text-wrap:balance;word-break:keep-all;font-size:clamp(14.5px,4.1vw,16px)}
-.facts{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 0;color:var(--muted);font-size:16px}
-.hero .about+.facts{margin-top:8px}
+.about{color:var(--muted);line-height:1.7;max-width:34em;margin:20px auto 0;text-wrap:balance;word-break:keep-all;font-size:clamp(14.5px,4.1vw,16px)}
+.facts{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 0;color:var(--muted);font-size:14px}
 .facts li+li::before{content:"·";margin:0 12px;color:var(--faint)}
 .stores{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 12px;margin-top:26px}
 .stores a{display:inline-block;line-height:0;border-radius:10px}
@@ -202,6 +201,7 @@ h1 span{display:block}
 .stores .google img{height:62.5px;width:auto;margin:-7.25px 0}
 .iab-note{max-width:440px;margin:14px auto 0;padding:12px 14px;border-radius:12px;background:var(--paper);border:1px solid var(--line);font-size:14px;color:var(--muted);line-height:1.55}
 .iab-note b{color:var(--ink)}
+.hero .stores{margin-top:24px}
 .stage{position:relative;height:clamp(430px,50vw,640px);margin-top:clamp(40px,4.5vw,56px);touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;
   -webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
 .thread{position:absolute;left:0;top:0;width:100%;height:44px;overflow:visible}
@@ -231,7 +231,7 @@ h1 span{display:block}
 html.js .hero .rise{opacity:0}
 html.js .hero.go .rise{animation:rise 1.1s var(--ease) forwards}
 .hero.go .eyebrow{animation-delay:.05s!important}.hero.go h1 span:nth-child(1){animation-delay:.15s!important}
-.hero.go h1 span:nth-child(2){animation-delay:.27s!important}.hero.go .about{animation-delay:.34s!important}.hero.go .facts{animation-delay:.4s!important}.hero.go .stores{animation-delay:.5s!important}
+.hero.go h1 span:nth-child(2){animation-delay:.27s!important}.hero.go .about{animation-delay:.34s!important}.hero.go .stores{animation-delay:.4s!important}.hero.go .facts{animation-delay:.5s!important}
 @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 html.js .hero .phone{opacity:0}
 html.js .hero.go .p-mid{animation:ph 1.3s .55s var(--ease) forwards}
@@ -389,12 +389,13 @@ html.js .rv.in{opacity:1;transform:none}
     <div class="wrap">
       <p class="eyebrow rise">쓰다 만 일기장이 몇 권인가요?</p>
       <h1><span class="rise">하루 한 줄이면</span> <span class="rise">충분해요</span></h1>
-      <p class="about rise">낙서장씨는 하루 한 줄 일기 앱이에요.</p>
-      <ul class="facts rise"><li>무료</li><li>회원가입 없이</li><li>기록은 내 폰에</li></ul>
+      <p class="about rise">하루쯤 쉬어도 쉼표가 이어줘요<br>
+        기록이 습관이 되는 일기 앱, 낙서장씨</p>
       <div class="stores rise">
         <a class="apple" href="https://apps.apple.com/app/apple-store/id6791676098?pt=129181180&amp;ct=site-hero&amp;mt=8"><img src="img/app-store-ko.svg" width="156" height="48" alt="App Store에서 다운로드하기"></a>
         <a class="google" href="https://play.google.com/store/apps/details?id=com.nakseojangssi.app&amp;referrer=utm_source%3Dnakseojangssi.com%26utm_medium%3Dsite%26utm_campaign%3Dhero"><img src="img/google-play-ko.png" width="186" height="72" alt="Google Play에서 다운로드"></a>
       </div>
+      <ul class="facts rise"><li>무료</li><li>회원가입 없이</li><li>기록은 내 폰에</li></ul>
       <p class="iab-note" id="iabNote" hidden>링크가 열리지 않으면<br>길게 눌러 <b>[링크 열기]</b>를 선택하시거나, App Store에서 <b>낙서장씨</b>를 검색해 주세요.</p>
     </div>
     <div class="stage" id="stage" aria-hidden="true">
